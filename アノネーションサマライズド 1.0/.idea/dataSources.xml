@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourceManagerImpl" format="xml" multifile-model="true">
+    <data-source source="LOCAL" name="@localhost" uuid="53c61983-7772-46a1-9d2f-a63aa6e28eee">
+      <driver-ref>openedge</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-driver>com.ddtek.jdbc.openedge.OpenEdgeDriver</jdbc-driver>
+      <jdbc-url>jdbc:datadirect:openedge://localhost:-1</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+    </data-source>
+  </component>
+</project>
